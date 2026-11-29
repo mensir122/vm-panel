@@ -1,1 +1,1 @@
-{"CPU":"Intel(R) Xeon(R) 6975P-C","Cores":4,"RAM_GB":15.3,"Disk_free_GB":88.3,"Disk_total_GB":144.3,"OS":"Linux 7.0.0-1018-aws","runnerId":"46185382327","capturedAt":"2026-11-28T20:18:19.208Z"}
+{"CPU":"AMD EPYC 7763 64-Core Processor","Cores":4,"RAM_GB":15.6,"Disk_free_GB":84.8,"Disk_total_GB":144.3,"OS":"Linux 7.0.0-1020-azure","runnerId":"46249305465","capturedAt":"2026-11-29T09:52:51.099Z"}
